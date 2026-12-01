@@ -1,0 +1,7 @@
+Inference experiment with a fixed pilot bandwidth and residual-based standard errors
+R = 800 replications, Q = 40 evaluation curves, nominal level 95%
+n h_mean cov_IPW cov_TIPW meanSE_IPW mcSD_IPW meanSE_TIPW mcSD_TIPW ratio_IPW ratio_TIPW
+100 0.9665 0.7692 0.7787 0.8795 2.1479 0.8788 2.0039 0.4095 0.4385
+200 0.9061 0.7815 0.7941 0.8214 1.8795 0.8189 1.7010 0.4370 0.4814
+400 0.8538 0.7998 0.8128 0.7407 1.4781 0.7368 1.3596 0.5011 0.5419
+800 0.8087 0.8066 0.8205 0.6430 1.1445 0.6395 1.0590 0.5618 0.6039
